@@ -1,0 +1,8 @@
+{
+  "manager": "apt",
+  "expected": {
+    "upgradable": 0,
+    "security": 0,
+    "reboot_required": 0
+  }
+}

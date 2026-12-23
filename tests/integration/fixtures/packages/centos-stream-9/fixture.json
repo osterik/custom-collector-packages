@@ -1,0 +1,8 @@
+{
+  "manager": "dnf",
+  "expected": {
+    "upgradable": -1,
+    "security": -1,
+    "reboot_required": -1
+  }
+}

@@ -1,0 +1,8 @@
+Listing...
+linux-firmware/jammy-updates 20220329.git681281e4-0ubuntu3.42 all [upgradable from: 20220329.git681281e4-0ubuntu3.40]
+linux-generic/jammy-updates,jammy-security 5.15.0.190.169 amd64 [upgradable from: 5.15.0.187.167]
+linux-headers-generic/jammy-updates,jammy-security 5.15.0.190.169 amd64 [upgradable from: 5.15.0.187.167]
+linux-image-generic/jammy-updates,jammy-security 5.15.0.190.169 amd64 [upgradable from: 5.15.0.187.167]
+linux-libc-dev/jammy-updates,jammy-security 5.15.0-190.200 amd64 [upgradable from: 5.15.0-187.197]
+wget/jammy-updates,jammy-security 1.21.2-2ubuntu1.5 amd64 [upgradable from: 1.21.2-2ubuntu1.4]
+xxd/jammy-security 2:8.2.3995-1ubuntu2.35 amd64 [upgradable from: 2:8.2.3995-1ubuntu2.34]

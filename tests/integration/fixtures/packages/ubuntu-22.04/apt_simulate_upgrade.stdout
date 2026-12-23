@@ -1,0 +1,15 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+The following packages have been kept back:
+  linux-firmware linux-generic linux-headers-generic linux-image-generic
+The following packages will be upgraded:
+  linux-libc-dev wget xxd
+3 upgraded, 0 newly installed, 0 to remove and 4 not upgraded.
+Inst xxd [2:8.2.3995-1ubuntu2.34] (2:8.2.3995-1ubuntu2.35 Ubuntu:22.04/jammy-security [amd64])
+Inst wget [1.21.2-2ubuntu1.4] (1.21.2-2ubuntu1.5 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst linux-libc-dev [5.15.0-187.197] (5.15.0-190.200 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf xxd (2:8.2.3995-1ubuntu2.35 Ubuntu:22.04/jammy-security [amd64])
+Conf wget (1.21.2-2ubuntu1.5 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf linux-libc-dev (5.15.0-190.200 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
